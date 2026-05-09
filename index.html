@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Mother's Day 💐</title>
+  <meta name="description"
+    content="A beautiful Happy Mother's Day tribute – celebrating the most amazing mom in the world." />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet" />
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --rose: #e8597a;
+      --pink: #f9a8c1;
+      --blush: #fce4ec;
+      --gold: #f7c873;
+      --cream: #fff9f5;
+      --dark: #3a1a2e;
+      --mid: #7b3f6e;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      background: var(--cream);
+      color: var(--dark);
+      overflow-x: hidden;
+      animation: bgPulse 10s infinite alternate linear;
+    }
+
+    @keyframes bgPulse {
+      0% {
+        background-color: #fff9f5;
+      }
+
+      50% {
+        background-color: #fff0f5;
+      }
+
+      100% {
+        background-color: #f5f0ff;
+      }
+    }
+
+    /* ─── HERO ─── */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(160deg, #fce4ec 0%, #f8bbd0 40%, #e91e8c22 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem 1.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+
+
+    .hero-emoji {
+      font-size: clamp(3.5rem, 12vw, 6rem);
+      margin-bottom: 0.5rem;
+      animation: bounce 2.5s ease-in-out infinite;
+      filter: drop-shadow(0 4px 16px #e8597a88);
+    }
+
+    @keyframes bounce {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-14px);
+      }
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 9vw, 5rem);
+      color: var(--rose);
+      line-height: 1.15;
+      text-shadow: 0 2px 24px #f9a8c188;
+      margin-bottom: 0.4rem;
+      animation: flashyGlow 2s infinite alternate ease-in-out;
+    }
+
+    .hero-sub {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: clamp(1rem, 4vw, 1.6rem);
+      color: var(--mid);
+      margin-bottom: 2rem;
+    }
+
+    .hero-msg {
+      max-width: 600px;
+      font-size: clamp(0.95rem, 3vw, 1.15rem);
+      color: #6b3455;
+      line-height: 1.8;
+      background: rgba(255, 255, 255, 0.55);
+      backdrop-filter: blur(8px);
+      border-radius: 20px;
+      padding: 1.2rem 1.8rem;
+      border: 1px solid #f9a8c166;
+      box-shadow: 0 8px 32px #e8597a18;
+      margin-bottom: 2.2rem;
+    }
+
+    .scroll-btn {
+      display: inline-block;
+      padding: 0.8rem 2.2rem;
+      background: linear-gradient(135deg, var(--rose), var(--mid));
+      color: #fff;
+      border-radius: 50px;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+      box-shadow: 0 6px 24px #e8597a44;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .scroll-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 32px #e8597a66;
+    }
+
+    /* ─── SECTION WRAPPER ─── */
+    section {
+      padding: 4rem 1.5rem;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.6rem, 6vw, 2.6rem);
+      color: var(--rose);
+      text-align: center;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-sub {
+      text-align: center;
+      color: var(--mid);
+      font-style: italic;
+      margin-bottom: 2.5rem;
+      font-size: 1rem;
+    }
+
+    /* ─── REASONS ─── */
+    .reasons {
+      background: linear-gradient(180deg, #fff9f5, #fce4ec88);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 1.4rem;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(6px);
+      border-radius: 20px;
+      padding: 1.6rem 1.4rem;
+      border: 1px solid #f9a8c144;
+      box-shadow: 0 4px 20px #e8597a0f;
+      transition: transform 0.25s, box-shadow 0.25s;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 32px #e8597a22;
+    }
+
+    .card-icon {
+      font-size: 2.4rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .card h3 {
+      font-family: 'Playfair Display', serif;
+      color: var(--rose);
+      margin-bottom: 0.4rem;
+      font-size: 1.1rem;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: #7b3f6e;
+      line-height: 1.65;
+    }
+
+    /* ─── LETTER ─── */
+    .letter-section {
+      background: #fff9f5;
+    }
+
+    .letter {
+      max-width: 680px;
+      margin: 0 auto;
+      background: linear-gradient(145deg, #fff, #fce4ec44);
+      border-radius: 24px;
+      padding: 2.5rem 2rem;
+      border: 1.5px solid #f9a8c166;
+      box-shadow: 0 8px 40px #e8597a14;
+      position: relative;
+    }
+
+    .letter::before {
+      content: '💌';
+      position: absolute;
+      top: -1.2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 2rem;
+    }
+
+    .letter p {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: clamp(0.95rem, 2.5vw, 1.1rem);
+      color: #5a2a4a;
+      line-height: 1.9;
+      margin-bottom: 1.1rem;
+    }
+
+    .letter .sign {
+      text-align: right;
+      font-weight: 700;
+      color: var(--rose);
+      font-style: normal;
+      font-size: 1.1rem;
+    }
+
+    /* ─── GALLERY ─── */
+    .gallery-section {
+      background: #0a0a0a;
+      /* Dark background for colorful lights to pop */
+      position: relative;
+      overflow: hidden;
+      padding: 6rem 1.5rem;
+    }
+
+    /* Colorful light leaks */
+    .light-leak {
+      position: absolute;
+      width: 40vw;
+      height: 40vw;
+      filter: blur(80px);
+      border-radius: 50%;
+      z-index: 1;
+      opacity: 0.4;
+      pointer-events: none;
+      animation: moveLight 15s infinite alternate ease-in-out;
+    }
+
+    .light-leak-1 {
+      background: radial-gradient(circle, var(--rose), transparent 70%);
+      top: -10%;
+      left: -10%;
+    }
+
+    .light-leak-2 {
+      background: radial-gradient(circle, var(--gold), transparent 70%);
+      bottom: -10%;
+      right: -10%;
+      animation-delay: -5s;
+    }
+
+    .light-leak-3 {
+      background: radial-gradient(circle, #8e44ad, transparent 70%);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      animation-duration: 20s;
+    }
+
+    @keyframes moveLight {
+      0% {
+        transform: translate(0, 0) scale(1);
+      }
+
+      100% {
+        transform: translate(20vw, 10vh) scale(1.2);
+      }
+    }
+
+    .gallery-section .section-title {
+      color: #fff;
+      text-shadow: 0 0 20px var(--rose);
+    }
+
+    .gallery-section .section-sub {
+      color: var(--pink);
+      opacity: 0.8;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      max-width: 1100px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .gallery-img-wrap {
+      position: relative;
+      padding: 12px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+      transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      cursor: pointer;
+      max-width: 90%;
+      animation: floatImage 6s infinite alternate ease-in-out;
+      opacity: 1;
+      /* Guaranteed visible */
+    }
+
+    .gallery-img-wrap:hover {
+      transform: scale(1.05) rotate(-1deg);
+      box-shadow: 0 30px 60px rgba(232, 89, 122, 0.6);
+      border-color: var(--rose);
+    }
+
+    @keyframes floatImage {
+      0% {
+        transform: translateY(0) rotate(0deg);
+      }
+
+      100% {
+        transform: translateY(-15px) rotate(1deg);
+      }
+    }
+
+    .gallery-img-wrap:hover {
+      transform: scale(1.05) rotate(-1deg);
+      box-shadow: 0 30px 60px rgba(232, 89, 122, 0.3);
+      border-color: var(--rose);
+    }
+
+    .gallery-img-wrap img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+      filter: saturate(1.1) contrast(1.05);
+    }
+
+    .gallery-section {
+      position: relative;
+      padding: 8rem 2rem;
+      text-align: center;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at top, rgba(255, 182, 193, 0.18), transparent 40%),
+        linear-gradient(to bottom, #12061f, #1d0f2f, #12061f);
+    }
+
+    .section-title {
+      font-size: clamp(2.5rem, 6vw, 5rem);
+      color: #fff5f7;
+      margin-bottom: 1rem;
+      letter-spacing: 1px;
+      text-shadow: 0 0 25px rgba(255, 192, 203, 0.4);
+    }
+
+    .section-sub {
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 1.2rem;
+      margin-bottom: 4rem;
+    }
+
+    .dreamy-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 2rem;
+    }
+
+    .glow-card {
+      position: relative;
+      padding: 2rem;
+      border-radius: 28px;
+      backdrop-filter: blur(16px);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      overflow: hidden;
+      transition: 0.5s ease;
+      cursor: pointer;
+      box-shadow:
+        0 10px 30px rgba(255, 105, 180, 0.08),
+        inset 0 0 20px rgba(255, 255, 255, 0.03);
+    }
+
+    .glow-card::before {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      background: linear-gradient(135deg,
+          rgba(255, 182, 193, 0.4),
+          rgba(255, 105, 180, 0.1),
+          transparent);
+      z-index: -1;
+      border-radius: inherit;
+    }
+
+    .glow-card:hover {
+      transform: translateY(-12px) scale(1.03);
+      box-shadow:
+        0 20px 50px rgba(255, 105, 180, 0.25),
+        0 0 30px rgba(255, 192, 203, 0.18);
+    }
+
+    .glow-card .emoji {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      animation: floaty 3s ease-in-out infinite;
+    }
+
+    .glow-card span {
+      display: block;
+      font-size: 1.5rem;
+      color: white;
+      font-weight: 700;
+      margin-bottom: 0.8rem;
+    }
+
+    .glow-card small {
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    .special {
+      background: linear-gradient(135deg,
+          rgba(255, 105, 180, 0.18),
+          rgba(255, 182, 193, 0.08));
+      border: 1px solid rgba(255, 192, 203, 0.3);
+    }
+
+    @keyframes floaty {
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-8px);
+      }
+    }
+
+    /* Magical shine effect */
+    .gallery-img-wrap::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.2), transparent);
+      transform: skewX(-25deg);
+      transition: 0.75s;
+    }
+
+    .gallery-img-wrap:hover::after {
+      left: 150%;
+    }
+
+    /* ─── WISHES CAROUSEL ─── */
+    .wishes-section {
+      background: linear-gradient(135deg, #f8bbd0, #f3e5f5);
+      padding: 4rem 1.5rem;
+    }
+
+    .carousel-wrap {
+      max-width: 700px;
+      margin: 0 auto;
+      position: relative;
+      overflow: hidden;
+      border-radius: 20px;
+    }
+
+    .carousel-track {
+      display: flex;
+      width: 100%;
+      transition: transform 0.5s ease;
+    }
+
+    .wish-slide {
+      flex: 0 0 100%;
+      padding: 2.5rem 2rem;
+      background: rgba(255, 255, 255, 0.65);
+      backdrop-filter: blur(10px);
+      text-align: center;
+    }
+
+    .wish-slide blockquote {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: clamp(1rem, 3.5vw, 1.25rem);
+      color: #5a2a4a;
+      line-height: 1.8;
+    }
+
+    .wish-slide cite {
+      display: block;
+      margin-top: 1rem;
+      color: var(--rose);
+      font-weight: 700;
+      font-style: normal;
+    }
+
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: var(--rose);
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      width: 38px;
+      height: 38px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      box-shadow: 0 4px 12px #e8597a44;
+      transition: background 0.2s;
+      z-index: 2;
+    }
+
+    .carousel-btn:hover {
+      background: var(--mid);
+    }
+
+    .carousel-btn.prev {
+      left: 8px;
+    }
+
+    .carousel-btn.next {
+      right: 8px;
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: linear-gradient(135deg, var(--dark), var(--mid));
+      color: #f9a8c1;
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    footer .big {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    footer p {
+      line-height: 1.8;
+    }
+
+    footer strong {
+      color: var(--gold);
+    }
+
+
+
+    /* Love Emoji Burst */
+    .love-burst {
+      position: fixed;
+      font-size: 1.5rem;
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%, -50%) scale(0.5);
+      animation: burstAnim 1s ease-out forwards;
+    }
+
+    @keyframes burstAnim {
+      0% {
+        transform: translate(-50%, -50%) scale(0.5) rotate(0deg);
+        opacity: 1;
+      }
+
+      100% {
+        transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(1.2) rotate(var(--r));
+        opacity: 0;
+      }
+    }
+
+    /* Flashy Glows */
+    .flashy-text {
+      animation: flashyGlow 2s infinite alternate ease-in-out;
+    }
+
+    @keyframes flashyGlow {
+      0% {
+        text-shadow: 0 0 10px var(--rose), 0 0 20px var(--rose);
+      }
+
+      100% {
+        text-shadow: 0 0 30px var(--gold), 0 0 50px var(--gold), 0 0 80px #fff;
+      }
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 480px) {
+      .cards {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .gallery {
+        grid-template-columns: 1fr 1fr 1fr;
+      }
+
+      .letter {
+        padding: 2rem 1.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+
+
+  <!-- New Photo Gallery Section -->
+  <section class="gallery-section" id="photo-gallery">
+    <div class="light-leak light-leak-1"></div>
+    <div class="light-leak light-leak-2"></div>
+    <div class="light-leak light-leak-3"></div>
+
+    <h2 class="section-title">Mom’s Memories</h2>
+    <p class="section-sub">Cherished moments captured in photos</p>
+    <div class="gallery">
+      <div class="gallery-img-wrap">
+        <img src="family.png" alt="Happy Mother's Day Memory"
+          style="width: 100%; min-height: 300px; background: #eee; border-radius: 8px; display: block;" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ REASONS ═══ -->
+
+
+  <!-- ═══ LETTER ═══ -->
+  <section class="letter-section" id="letter">
+    <h2 class="section-title">A Letter to Mom</h2>
+    <p class="section-sub">From the bottom of my heart</p>
+    <div class="letter">
+      <p>Dear Mom,</p>
+      <p>I don't say it often enough, but you are the most incredible person I know. You gave up so much so I could
+        have everything. You turned ordinary moments into beautiful memories I will cherish forever.</p>
+      <p>Your laughter is the soundtrack of my happiest days. Your advice is the compass that guides me. Your love is
+        the foundation I stand on — unshakeable and unconditional.</p>
+      <p>On this special day, I want you to know: every single thing you have done has mattered. You shaped me. You
+        inspire me. You are my greatest gift.</p>
+      <p>Thank you for being you. I love you beyond measure, Mom — today, tomorrow, and always. 💖</p>
+      <p class="sign">— Karthik & Arjun 🌸</p>
+    </div>
+  </section>
+
+  <!-- ═══ GALLERY ═══ -->
+  <!-- <section class="gallery-section" id="gallery">
+    <h2 class="section-title">Mom's World</h2>
+    <p class="section-sub">Everything she is, everything she gives</p>
+    <div class="gallery">
+      <div class="gallery-item">🌷<span>Kindness</span></div>
+      <div class="gallery-item">☀️<span>Sunshine</span></div>
+      <div class="gallery-item">🧁<span>Sweet</span></div>
+      <div class="gallery-item">💐<span>Beauty</span></div>
+      <div class="gallery-item">🌿<span>Nurturing</span></div>
+      <div class="gallery-item">🦋<span>Freedom</span></div>
+      <div class="gallery-item">🎶<span>Joy</span></div>
+      <div class="gallery-item">🌹<span>Love</span></div>
+      <div class="gallery-item">✨<span>Magic</span></div>
+    </div>
+  </section> -->
+
+  <section class="gallery-section" id="gallery">
+    <div class="floating-hearts"></div>
+
+    <h2 class="section-title">The Universe She Built ✨</h2>
+    <p class="section-sub">
+      Every smile of mine was first born from her love
+    </p>
+
+    <div class="gallery dreamy-grid">
+
+      <div class="gallery-item glow-card">
+        <div class="emoji">🌸</div>
+        <span>Softest Heart</span>
+        <small>She turned ordinary days into beautiful memories</small>
+      </div>
+
+      <div class="gallery-item glow-card">
+        <div class="emoji">☀️</div>
+        <span>My Morning Light</span>
+        <small>The warmth that never failed me</small>
+      </div>
+
+      <div class="gallery-item glow-card">
+        <div class="emoji">🕊️</div>
+        <span>Peace</span>
+        <small>Her voice could calm every storm inside me</small>
+      </div>
+
+      <div class="gallery-item glow-card">
+        <div class="emoji">🎀</div>
+        <span>Care</span>
+        <small>Love hidden in every tiny thing she does</small>
+      </div>
+
+      <div class="gallery-item glow-card">
+        <div class="emoji">🌙</div>
+        <span>Comfort</span>
+        <small>Like moonlight after a difficult day</small>
+      </div>
+
+      <div class="gallery-item glow-card">
+        <div class="emoji">🦋</div>
+        <span>Freedom</span>
+        <small>She taught me how to fly without fear</small>
+      </div>
+
+      <div class="gallery-item glow-card">
+        <div class="emoji">🎶</div>
+        <span>Happiness</span>
+        <small>The laughter that fills our home</small>
+      </div>
+
+      <div class="gallery-item glow-card">
+        <div class="emoji">💖</div>
+        <span>Infinite Love</span>
+        <small>The kind that asks for nothing back</small>
+      </div>
+
+      <div class="gallery-item glow-card special">
+        <div class="emoji">👑</div>
+        <span>My Forever Hero</span>
+        <small>The strongest soul I will ever know</small>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ WISHES CAROUSEL ═══ -->
+  <section class="wishes-section" id="wishes">
+    <h2 class="section-title" style="color:#6b3455;">Beautiful Wishes</h2>
+    <p class="section-sub" style="color:#9c4f7c;">Timeless words for an amazing mom</p>
+    <div class="carousel-wrap">
+      <div class="carousel-track" id="track">
+        <!-- <div class="wish-slide">
+          <blockquote>"A mother's love is the fuel that enables a normal human being to do the impossible."
+          </blockquote><cite>— Marion C. Garretty</cite>
+        </div>
+        <div class="wish-slide">
+          <blockquote>"The heart of a mother is a deep abyss at the bottom of which you will always find forgiveness."
+          </blockquote><cite>— Honoré de Balzac</cite>
+        </div> -->
+        <div class="wish-slide">
+          <blockquote>"I love u amma forever"</blockquote>
+          <cite>— karthik & arjun</cite>
+        </div>
+        <div class="wish-slide">
+          <blockquote>"Every life u live , U have to be my Amma"</blockquote><cite>—
+            Arjun & ME</cite>
+        </div>
+        <div class="wish-slide">
+          <blockquote>"Thank you amma & Nanna for everything"</blockquote><cite>— karthik & arjun</cite>
+        </div>
+      </div>
+      <button class="carousel-btn prev" id="prevBtn">‹</button>
+      <button class="carousel-btn next" id="nextBtn">›</button>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="big">💖</div>
+    <p><strong>Happy Mother's Day, Mom!</strong></p>
+    <p>Thank you for your endless love, patience, and sacrifice.<br />You are my hero — always and forever.</p>
+    <p style="margin-top:1rem; font-size:0.8rem; opacity:0.6;">Made with love 🌸 · GK & GA</p>
+  </footer>
+
+  <script>
+    // ─── CAROUSEL ───
+    let cur = 0;
+    const track = document.getElementById('track');
+    const slides = track.querySelectorAll('.wish-slide');
+    function goTo(n) {
+      cur = (n + slides.length) % slides.length;
+      track.style.transform = `translateX(-${cur * 100}%)`;
+    }
+    document.getElementById('prevBtn').addEventListener('click', () => goTo(cur - 1));
+    document.getElementById('nextBtn').addEventListener('click', () => goTo(cur + 1));
+    setInterval(() => goTo(cur + 1), 4500);
+
+    // ─── FADE-IN ON SCROLL ───
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (en.isIntersecting) {
+          en.target.style.opacity = 1;
+          en.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.card, .letter, .gallery-item, .scroll-reveal').forEach(el => {
+      if (!el.classList.contains('scroll-reveal')) {
+        el.style.opacity = 0;
+        el.style.transform = 'translateY(30px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      }
+      obs.observe(el);
+    });
+
+    // ─── LOVE EMOJI BURST ───
+    const emojis = ['💖', '❤️', '😍', '💕', '🥰', '💗'];
+    function spawnLoveBurst(x, y) {
+      for (let i = 0; i < 8; i++) {
+        const el = document.createElement('div');
+        el.className = 'love-burst';
+        el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        el.style.left = x + 'px';
+        el.style.top = y + 'px';
+
+        const angle = Math.random() * Math.PI * 2;
+        const dist = 40 + Math.random() * 60;
+        const tx = Math.cos(angle) * dist;
+        const ty = Math.sin(angle) * dist - 20;
+
+        el.style.setProperty('--tx', tx + 'px');
+        el.style.setProperty('--ty', ty + 'px');
+        el.style.setProperty('--r', (Math.random() * 360) + 'deg');
+
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 1000);
+      }
+    }
+
+    document.addEventListener('click', e => spawnLoveBurst(e.clientX, e.clientY));
+    document.addEventListener('touchstart', e => {
+      [...e.touches].forEach(t => spawnLoveBurst(t.clientX, t.clientY));
+    }, { passive: true });
+  </script>
+</body>
+
+</html>
